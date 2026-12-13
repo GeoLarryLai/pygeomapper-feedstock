@@ -15,9 +15,8 @@ source:
     - drop-forge3d.patch
 
 build:
-  number: 0
+  number: 1
   skip:
-    - win
     # pyo3 0.22 supports CPython up to 3.13
     - match(python, ">=3.14")
   script:
